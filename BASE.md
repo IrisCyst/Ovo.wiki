@@ -2,26 +2,35 @@ CAP -1
 **Presentación del protagonista**
 * Entierro de la tía, *dialogo CURA* encuentra foto 
 * Casa: Se encuentra a su vecina y le da el ovo pero no quiere ponérselo 
+FOTO HABLANDO
 
 CAP 0
-* Trabajo: Escritor Necrológicas en el periódico local. (Presentar las opciones dentro del trabajo)
-Presentación lugar de trabajo . 
-* Casa: Después de un par de días malos de trabajo, busca información sobre el ovo y acaba decidiendo por utilizarlo pero no acaba de tener mucho éxito, tiene 3 huevos dentro
+* Trabajo: Sonido teléfonos oficina. Aparece el escenario. Hablando por teléfono con un cliente. Secretario oficina relacionada con el Arte. (Mecánica: Presentar las opciones dentro del trabajo, decidir como escribir un mail, trabajo repetitivo pero startup, contraponer lo moderno con lo antiguo)
+Acaba el trabajo y momento sexy mochila, habla con su compañero crush. 
+(Árbol diálogo con opción a desbloquear una comida)
 
+[Desbloquear una comida con crush y si finges ser gracioso desbloqueas que te invite
+* Bar: Diálogos sin opción EASTER EGG]
+
+* Casa: Después de un par de días malos de trabajo, decide buscar info OVO [foto]
+* INTERFAZ PC 
+* Momento OVO . gif dildo colores bonitos, Rayos - X , PUPILA, EXTASIS, Visual 3 huevos dentro
 
 CAP 1
 **Menarquía**
-* DÍA 1: Trabajo: Día normal / Comer con su madre, cae el primer huevo, extrañado / Casa: Llamada perdida ex, habla con él y quedan 
-* DÍA 2: Trabajo: Posible ascenso / Conversación vecina / Cae el segundo / 
-* DÍA 3: Casa: Día descanso, prepararse para la comida con el ex, nota algo dentro en la ducha, se empieza a preocupar / Queda con el Ex y no puede dejar de pensar en el huevo / Al irse, quiere volver a quedar, la vuelta a casa se obsesiona
+* DÍA 1: Trabajo: Día normal, reflexión sobre el OVO, ni fu ni fa / Comer con su madre, cae el primer huevo, extrañado / Casa: Llamada perdida ex, habla con él y quedan [FOTO HABLA] 
+* DÍA 2: Trabajo: Posible ascenso / Conversación vecina / Cae el segundo / foto hablA (prota asustado)
+* DÍA 3: Casa: Día descanso, prepararse para la comida con el ex, nota algo dentro en la ducha, se empieza a preocupar / [Habla con la foto, le da apoyo pero se nota cierto cansancio] Queda con el Ex y no puede dejar de pensar en el huevo / Al irse, quiere volver a quedar, la vuelta a casa se obsesiona
  
 CAP2
 **Embarazo**
 * Casa: Descubre que tiene un huevo alien ? dentro 
 * Declive 
 * Trabajo: Despido
+* Declive
 * Rechazo ex  
-* Descubrimiento vecina
+* Momento video paz antes del apocalipsis 
+* Pasillo: Descubrimiento vecina
 
 CAP 3
 **Parto**
