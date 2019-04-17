@@ -14,7 +14,9 @@ Acaba el trabajo y momento sexy mochila, habla con su compañero crush.
 
 * Casa: Después de un par de días malos de trabajo, decide buscar info OVO [foto]
 * INTERFAZ PC 
-* Momento OVO . gif dildo colores bonitos, Rayos - X , PUPILA, EXTASIS, Visual 3 huevos dentro
+VIDEO estructura: Buscando xvideos, lo abre, y mientras elige un video para el mouse y decide buscar información del ovopositor. Abre el google de ovopositor, ve que es una cosa animal, luego busca "ovopositor dildo", va al artículo de Vice, lee un poco y subraya algo, luego le da play al video explicativo.
+VIDEO INSERCIÓN: 1o: escena rayos x - gif de el con el dildo y el fondo gifs - video de entrañas - el con el dildo y gifs - gif de expansión que has hecho tú - pupilas - gif de el con el dildo otra vez (fondo fuegos artificiales)
+Visual 3 huevos dentro
 
 CAP 1
 **Menarquía**
